@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home — Rohit Jambhulkar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta
+      name="description"
+      content="Portfolio of Rohit Jambhulkar — Developer & Researcher"
+    />
+    <style>
+      .grad-bg {
+        background: linear-gradient(
+          135deg,
+          #6b21a8 0%,
+          #0ea5e9 50%,
+          #8b5cf6 100%
+        );
+      }
+      .card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.03),
+          rgba(255, 255, 255, 0.01)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen text-slate-100 bg-slate-900">
+    <nav class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full grad-bg flex items-center justify-center text-white font-bold"
+        >
+          OK
+        </div>
+        <div>
+          <div class="text-lg font-semibold">Rohit Jambhulkar</div>
+          <div class="text-xs text-slate-400">MCA Student • Developer</div>
+        </div>
+      </a>
+      <div class="space-x-4">
+        <a href="index.html" class="text-slate-200 hover:underline">Home</a>
+        <a href="about.html" class="text-slate-200 hover:underline">About</a>
+        <a href="projects.html" class="text-slate-200 hover:underline"
+          >Projects</a
+        >
+        <a href="research.html" class="text-slate-200 hover:underline"
+          >Research</a
+        >
+        <a href="contact.html" class="text-slate-200 hover:underline"
+          >Contact</a
+        >
+      </div>
+    </nav>
+    <main class="max-w-6xl mx-auto p-6">
+      <section class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold mb-4">
+            Hi, I'm Rohit — Developer & Researcher
+          </h1>
+          <p class="text-slate-300 mb-4">
+            MCA student building ML projects, voice assistants for farmers, and
+            web applications. I create practical tools that help people and
+            communities.
+          </p>
+          <div class="flex gap-4">
+            <a
+              href="projects.html"
+              class="px-4 py-2 rounded-md grad-bg font-semibold"
+              >See Projects</a
+            >
+            <a
+              href="about.html"
+              class="px-4 py-2 rounded-md border border-slate-700"
+              >About Me</a
+            >
+            <a
+              href="assets/Rohit_Jambhulkar_Resume.pdf"
+              download
+              class="px-4 py-2 rounded-md bg-emerald-600"
+              >Download Resume</a
+            >
+          </div>
+        </div>
+        <div class="p-6 card rounded-2xl">
+          <img
+            src="assets/profile.jpg"
+            alt="Rohit"
+            class="w-full rounded-lg object-cover h-80 object-top"
+          />
+        </div>
+      </section>
+
+      <section class="mt-12">
+        <h2 class="text-2xl font-semibold mb-4">Featured Projects</h2>
+        <div class="grid md:grid-cols-3 gap-6" id="featured">
+          <div class="p-4 rounded-lg card">
+            <h3 class="font-semibold">Early Prediction of Genetic Disorder</h3>
+            <p class="text-slate-300 text-sm">
+              ML model for early detection using classification algorithms.
+            </p>
+            <a
+              href="research.html"
+              class="text-sm text-sky-300 mt-3 inline-block"
+              >Read more →</a
+            >
+          </div>
+          <div class="p-4 rounded-lg card">
+            <h3 class="font-semibold">KrushiMate</h3>
+            <p class="text-slate-300 text-sm">
+              Offline voice assistant for Marathi/Hindi-speaking farmers.
+            </p>
+            <a
+              href="projects.html"
+              class="text-sm text-sky-300 mt-3 inline-block"
+              >Read more →</a
+            >
+          </div>
+          <div class="p-4 rounded-lg card">
+            <h3 class="font-semibold">Gramin RetailMate</h3>
+            <p class="text-slate-300 text-sm">
+              Billing & stock software for village retail stores
+              (offline-ready).
+            </p>
+            <a
+              href="projects.html"
+              class="text-sm text-sky-300 mt-3 inline-block"
+              >Read more →</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="text-center text-slate-400 p-6">
+      © 2025 Rohit Jambhulkar •
+      <a href="https://github.com" target="_blank" class="underline">GitHub</a>
+      •
+      <a href="https://linkedin.com" target="_blank" class="underline"
+        >LinkedIn</a
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

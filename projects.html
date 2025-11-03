@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Projects — Rohit Jambhulkar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta
+      name="description"
+      content="Portfolio of Rohit Jambhulkar — Developer & Researcher"
+    />
+    <style>
+      .grad-bg {
+        background: linear-gradient(
+          135deg,
+          #6b21a8 0%,
+          #0ea5e9 50%,
+          #8b5cf6 100%
+        );
+      }
+      .card {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.03),
+          rgba(255, 255, 255, 0.01)
+        );
+        border: 1px solid rgba(255, 255, 255, 0.06);
+      }
+    </style>
+  </head>
+  <body class="min-h-screen text-slate-100 bg-slate-900">
+    <nav class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="w-10 h-10 rounded-full grad-bg flex items-center justify-center text-white font-bold"
+        >
+          OK
+        </div>
+        <div>
+          <div class="text-lg font-semibold">Rohit Jambhulkar</div>
+          <div class="text-xs text-slate-400">MCA Student • Developer</div>
+        </div>
+      </a>
+      <div class="space-x-4">
+        <a href="index.html" class="text-slate-200 hover:underline">Home</a>
+        <a href="about.html" class="text-slate-200 hover:underline">About</a>
+        <a href="projects.html" class="text-slate-200 hover:underline"
+          >Projects</a
+        >
+        <a href="research.html" class="text-slate-200 hover:underline"
+          >Research</a
+        >
+        <a href="contact.html" class="text-slate-200 hover:underline"
+          >Contact</a
+        >
+      </div>
+    </nav>
+    <main class="max-w-6xl mx-auto p-6">
+      <section>
+        <h2 class="text-3xl font-bold mb-4">Projects</h2>
+        <p class="text-slate-300 mb-6">
+          Auto-loaded from GitHub plus manual highlights.
+        </p>
+
+        <div id="projects-grid" class="grid md:grid-cols-3 gap-6"></div>
+
+        <div class="mt-8">
+          <h3 class="text-2xl font-semibold mb-3">Manual Project Highlights</h3>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="p-4 card rounded-lg">
+              <h4 class="font-semibold">Online Crime Reporting System</h4>
+              <p class="text-slate-300 text-sm">
+                PHP + MySQL system with role-based dashboards and file uploads.
+              </p>
+            </div>
+            <div class="p-4 card rounded-lg">
+              <h4 class="font-semibold">Gramin RetailMate</h4>
+              <p class="text-slate-300 text-sm">
+                Desktop software for village retail shops (offline billing &
+                udhaari).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="text-center text-slate-400 p-6">
+      © 2025 Rohit Jambhulkar •
+      <a href="https://github.com" target="_blank" class="underline">GitHub</a>
+      •
+      <a href="https://linkedin.com" target="_blank" class="underline"
+        >LinkedIn</a
+      >
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
